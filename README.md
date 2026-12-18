@@ -1,16 +1,131 @@
-## Hi there 👋
 
-<!--
-**ziaanalytics/ziaanalytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Ziaullah Khan 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+Economics | Finance | Data Analytics | Research
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<a href="https://www.linkedin.com/in/zia-developer/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin">
+</a>
+<a href="https://github.com/ziaanalytics">
+<img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github">
+</a>
+</p>
+
+---
+
+## About Me
+
+I am an Economics graduate from the University of
+Malakand with experience in accounting, financial
+operations and academic research.
+
+My interests lie at the intersection of economics,
+finance and data analytics. I enjoy working with
+economic and financial data, exploring market
+behaviour and applying statistical methods to
+real-world problems.
+
+I am currently developing a portfolio of analytical
+projects covering financial performance, economic
+research, econometrics and business intelligence.
+
+## Education
+
+- BS Economics — University of Malakand
+- CGPA: 3.64/4.00
+- IELTS: 7.5
+
+## Professional Experience
+
+### Accounts Officer
+
+- Financial reporting and bookkeeping
+- Accounts payable and receivable
+- Bank reconciliation
+- Payroll and invoice management
+
+### Research Assistant
+
+- Data collection and cleaning
+- Statistical and econometric analysis
+- Hypothesis testing
+- Academic research and documentation
+
+## Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Stata](https://img.shields.io/badge/Stata-1A5276?style=for-the-badge)
+![SPSS](https://img.shields.io/badge/SPSS-145DA0?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+
+## Finance & Investment Interests
+
+- Financial Statement Analysis
+- Corporate Finance
+- Investment Research
+- Equity Markets
+- Financial Modeling and Valuation
+- Risk and Return Analysis
+- Portfolio Management
+- Behavioural Finance
+
+## Featured Projects
+
+### Pakistan Macroeconomic and Econometric Analysis
+
+An empirical analysis of Pakistan's economic
+performance from 2000 to 2025 using World Bank
+data and Python.
+
+**Methods:**
+
+- Exploratory Data Analysis
+- Ordinary Least Squares Regression
+- Okun's Law and Phillips Curve
+- HAC Robust Standard Errors
+- ADF Stationarity Testing
+- Dynamic Inflation Modeling
+
+[View Project](https://github.com/ziaanalytics/economic-indicators-analysis)
+
+## Research Interests
+
+- Financial Economics
+- Behavioural Economics
+- Applied Econometrics
+- Development Economics
+- Monetary Economics
+- Capital Markets
+- Data Analytics
+
+## Currently Learning
+
+- Financial Modeling and Valuation
+- Advanced Python for Finance
+- SQL for Business Analytics
+- Power BI
+- Time-Series Forecasting
+- Portfolio Risk Analysis
+
+## GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ziaanalytics&show_icons=true&theme=transparent)
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/zia-developer/)
+- [GitHub](https://github.com/ziaanalytics)
+
+---
+
+<p align="center">
+Turning economic and financial data into meaningful insights.
+</p>
