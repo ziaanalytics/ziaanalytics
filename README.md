@@ -79,23 +79,41 @@ research, econometrics and business intelligence.
 
 ## Featured Projects
 
-### Pakistan Macroeconomic and Econometric Analysis
+### 1. Pakistan Banking Sector Financial Analysis (2020–2025)
 
-An empirical analysis of Pakistan's economic
-performance from 2000 to 2025 using World Bank
-data and Python.
+Comparative financial analysis of five major Pakistani banks using standalone annual financial statements.
 
-**Methods:**
+- Reconciled 665 core financial observations across seven years.
+- Performed 210 accounting identity checks.
+- Analysed profitability, efficiency, leverage, credit risk and capital adequacy.
+- Developed a composite performance scorecard with four weighting scenarios.
+- Built an interactive financial dashboard using Plotly.
 
-- Exploratory Data Analysis
-- Ordinary Least Squares Regression
-- Okun's Law and Phillips Curve
-- HAC Robust Standard Errors
-- ADF Stationarity Testing
-- Dynamic Inflation Modeling
+**Tools:** Python, pandas, NumPy, Matplotlib, Seaborn, Plotly
 
-[View Project](https://github.com/ziaanalytics/economic-indicators-analysis)
+[Repository](https://github.com/ziaanalytics/pakistan-banking-sector-analysis) |
+[Interactive Dashboard](https://ziaanalytics.github.io/pakistan-banking-sector-analysis/) |
+[Executive Report](https://github.com/ziaanalytics/pakistan-banking-sector-analysis/blob/main/reports/executive_report.pdf)
 
+---
+
+### 2. Pakistan Macroeconomic and Econometric Analysis (2000–2025)
+
+An empirical investigation of Pakistan's economic performance using World Bank development indicators.
+
+- Automated economic data collection through the World Bank API.
+- Examined Okun's Law and the Phillips Curve using OLS regression.
+- Conducted stationarity tests and regression diagnostics.
+- Investigated inflation persistence using dynamic regression models.
+- Evaluated model sensitivity through influence diagnostics and leave-one-out analysis.
+
+**Tools:** Python, pandas, NumPy, Statsmodels, Matplotlib, Seaborn, Plotly
+
+[Repository](https://github.com/ziaanalytics/economic-indicators-analysis) |
+[Interactive Dashboard](https://ziaanalytics.github.io/economic-indicators-analysis/) |
+[Executive Report](https://github.com/ziaanalytics/economic-indicators-analysis/blob/main/reports/Pakistan_Macroeconomic_Executive_Report.pdf)
+
+---
 ## Research Interests
 
 - Financial Economics
